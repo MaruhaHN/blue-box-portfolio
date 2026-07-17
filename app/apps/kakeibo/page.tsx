@@ -12,7 +12,7 @@ export default function KakeiboPage() {
           毎日の収支を管理できる家計簿アプリです。
         </p>
 <a
-  href="https://あなたのVercelのURL"
+  href="https://kakeibo-app-pi-six.vercel.app/"
   target="_blank"
   rel="noopener noreferrer"
  className="
